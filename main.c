@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include "funcoes.h"
 #include <locale.h>
 #include <string.h>
 #include <stdlib.h>
@@ -16,7 +15,9 @@ int main ()
     float nota1 [QTD_ALUNOS];
     float nota2 [QTD_ALUNOS];
     float media [QTD_ALUNOS];
-    float somaMedia, mediaTurma, totalAlunos;
+    float somaMedia = 0;
+    float mediaTurma = 0;
+    int totalAlunos = 0;
 
     for (i = 0; i < QTD_ALUNOS; i++)
     {
@@ -56,7 +57,7 @@ int main ()
         
     }
 
-    printf("Ao todo temos %.0f alunos acima da média da turma, que é %.2f", totalAlunos, mediaTurma);
+    printf("Ao todo temos %d alunos acima da média da turma, que é %.1f", totalAlunos, mediaTurma);
 
     return 0;
 }
